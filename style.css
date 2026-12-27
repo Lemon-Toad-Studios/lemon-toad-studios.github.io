@@ -1,0 +1,29 @@
+/* Pure black matches the banner's background exactly, so the banner has no visible edge. */
+:root{color-scheme:dark;--black:#000;--panel:#15140d;--lemon:#ffd91c;--white:#f5f5f5;--soft:#c9c6b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--soft);font:18px/1.55 Bahnschrift,Barlow,system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h2,h3{color:var(--white)}
+h2{font-size:clamp(32px,4.5vw,52px);line-height:1.05;font-weight:700;text-wrap:balance;margin-bottom:20px}
+h3{font-size:24px;line-height:1.2;margin-bottom:4px}
+p{max-width:62ch}
+section{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}
+a:focus-visible{outline:3px solid var(--lemon);outline-offset:4px}
+
+/* Studio page */
+.studio{padding:clamp(16px,4vw,56px) max(5vw,16px) 0}
+.studio picture img{width:100%;max-width:1400px;margin:auto}
+.feature{padding-top:clamp(24px,3vw,40px)}
+.teaser{border:1px solid #2b2a24;padding-bottom:clamp(24px,4vw,48px);text-align:center}
+.teaser img{width:100%;-webkit-mask:linear-gradient(#000 65%,transparent);mask:linear-gradient(#000 65%,transparent)}
+.teaser h2{margin:clamp(12px,2vw,24px) 16px 0}
+.teaser p{margin:12px auto 0;padding:0 16px;font-size:20px;text-wrap:balance}
+
+footer{padding:32px max(5vw,16px)}
+footer .wrap{display:flex;gap:20px;align-items:center}
+footer p{font-size:16px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
