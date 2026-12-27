@@ -1,0 +1,20 @@
+/* Hexbridge page only. Colours and typeface come from the game's own menus (ui_style.h). */
+:root{--night:#0c0d14;--panel:#10121c;--amber:#ffce78;--paper:#f2e8d0;--ink:#2c241e;--red-ink:#962824;--text:#f6f0e4;--dim:#b0a89c}
+body{background:var(--night);color:var(--dim);font-family:"Noto Serif",Georgia,serif}
+h2,h3{color:var(--text)}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.15}
+nav .home,nav a:hover{color:var(--amber)}
+header.poster .scene{aspect-ratio:16/8.4;max-height:86vh}
+
+/* The Ministry's memo, as in the game's opening */
+.memo{background:var(--paper);color:var(--ink);max-width:820px;margin:auto;padding:clamp(28px,5vw,60px)}
+.memo h2{color:var(--ink)}
+.memo p{font-size:20px}
+.memo p+p{margin-top:16px}
+.memo .from{color:var(--red-ink);font-weight:700;margin-bottom:20px}
+
+.play{background:var(--panel)}
+.shots h3{color:var(--amber)}
+.state p+p{margin-top:16px}
+footer{background:#000}
+@media(max-width:760px){header.poster .scene{aspect-ratio:4/3}}

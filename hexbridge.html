@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hexbridge</title>
+<meta name="description" content="A top-down mystery in an English village where somebody is raising the dead. In development for Windows.">
+<meta property="og:title" content="Hexbridge">
+<meta property="og:description" content="A top-down mystery in an English village where somebody is raising the dead. In development for Windows.">
+<meta property="og:image" content="https://lemon-toad-studios.github.io/images/hexbridge-stones.webp">
+<link rel="icon" href="images/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hexbridge.css">
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="home" href="index.html">Lemon Toad Studios</a>
+  <a href="#case">The case</a>
+  <a href="#village">The village</a>
+</nav>
+<header class="poster">
+  <img class="scene" src="images/hexbridge-stones.webp" width="1280" height="720" alt="The Inspector watching a glowing purple ritual among standing stones at night">
+  <h1 class="logo wordmark">Hexbridge</h1>
+</header>
+
+<main>
+<section>
+  <div class="memo">
+    <p class="from">Ministry of Magical Affairs</p>
+    <h2>Somebody in the village is a necromancer</h2>
+    <p>Graves have opened, there are lights at the standing stones, and four of the locals have something to hide. You're the Inspector sent down from London to find out which of them is raising the dead.</p>
+    <p>You have a car, a few spells and a dog called Biscuit.</p>
+  </div>
+</section>
+
+<section class="play" id="case">
+  <div class="wrap">
+    <h2>Work the case</h2>
+    <div class="shots">
+      <figure>
+        <img src="images/hexbridge-pub.webp" width="1280" height="720" loading="lazy" alt="Villagers drinking at candlelit tables in the Crooked Lantern pub">
+        <figcaption><h3>Ask around</h3>Everyone in Hexbridge has a routine and something to say. The Crooked Lantern is a good place to start, and your room is upstairs.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/hexbridge-rain.webp" width="1280" height="720" loading="lazy" alt="The Inspector and Biscuit on a quayside road in the rain at night">
+        <figcaption><h3>Look where you shouldn't</h3>Search the suspects' homes, creep in through the old sewer, and send Biscuit after whatever's been buried.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/hexbridge-graveyard.webp" width="1280" height="720" loading="lazy" alt="The Inspector casting a bolt of blue light among gravestones">
+        <figcaption><h3>Mind the dead</h3>After dark they climb out of the graves and come for you. Knock them down with a spell, or run them over.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/hexbridge-street.webp" width="1280" height="720" loading="lazy" alt="The Inspector and Biscuit by the quay in the evening">
+        <figcaption><h3>Name the culprit</h3>Your notebook keeps the clues and crosses off suspects who don't fit. Get it wrong too often and London calls you back.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="village">
+  <div class="wrap">
+    <h2>A village and the country around it</h2>
+    <div class="tracks">
+      <figure class="big"><img src="images/hexbridge-village.webp" width="1280" height="720" loading="lazy" alt="Hexbridge from above, with rowing boats on the river, brick shops and a blue sports car"><figcaption>The quays</figcaption></figure>
+      <figure class="big"><img src="images/hexbridge-river.webp" width="1280" height="720" loading="lazy" alt="The Inspector and Biscuit beside a misty river at sunrise"><figcaption>The river at dawn</figcaption></figure>
+    </div>
+    <p>Walk it or drive it. There are shops, farms and a church, deep forest to the south, and a snowy mountain with a hermit at the top. Day turns to night, and the weather comes and goes.</p>
+  </div>
+</section>
+
+<section class="play state">
+  <div class="wrap">
+    <h2>Still being made</h2>
+    <p>Hexbridge is a single-player game in development for Windows, with keyboard or controller. There's no release date yet.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html"><img src="images/avatar.png" width="96" height="96" alt="Lemon Toad Studios home"></a>
+    <p>© <span id="year">Current year</span> Lemon Toad Studios<br>Screenshots are from a game in development and will change.</p>
+  </div>
+</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+</body>
+</html>
