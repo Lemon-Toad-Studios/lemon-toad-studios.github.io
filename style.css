@@ -50,8 +50,10 @@ dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,56px
 dt{font-size:26px;font-weight:700;line-height:1.2;color:var(--lemon)}
 
 footer{padding:32px max(5vw,16px)}
-footer .wrap{display:flex;gap:20px;align-items:center}
-footer p{font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+footer p{font-size:16px;flex:1 1 200px}
+footer .social{color:var(--lemon);font-weight:700;padding:10px 0}
+footer .social:hover{color:var(--white)}
 
 @media(max-width:760px){
   .shots,.tracks{grid-template-columns:1fr}
